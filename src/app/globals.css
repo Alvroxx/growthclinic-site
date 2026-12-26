@@ -1,0 +1,155 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-jakarta), system-ui, -apple-system, sans-serif;
+  --font-serif: var(--font-serif-accent), Georgia, "Times New Roman", serif;
+  --font-mono: var(--font-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+:root {
+  --gc-bg: #05080f;
+  --gc-surface: #0b111e;
+  --gc-surface-elevated: #101829;
+  --gc-emerald: #10b981;
+  --gc-emerald-bright: #34d399;
+  --gc-gold: #e5c37e;
+  --gc-ink: #f8fafc;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #05080f;
+    color: #f8fafc;
+    overflow-x: clip;
+  }
+
+  body {
+    background-color: #05080f;
+    color: #f8fafc;
+    overflow-x: clip;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+/* Precision architectural background grid */
+.bg-clinic-grid {
+  background-image:
+    linear-gradient(to right, rgba(148, 163, 184, 0.055) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(148, 163, 184, 0.055) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+/* Emerald + Champagne shimmer on hero signature phrase */
+@keyframes emeraldShimmer {
+  0% {
+    background-position: -180% center;
+  }
+  100% {
+    background-position: 180% center;
+  }
+}
+
+.text-emerald-shimmer {
+  background: linear-gradient(
+    110deg,
+    #10b981 0%,
+    #34d399 28%,
+    #d1fae5 48%,
+    #e5c37e 66%,
+    #10b981 100%
+  );
+  background-size: 240% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: emeraldShimmer 7s ease-in-out infinite;
+}
+
+/* Subtle CTA highlight sheen */
+@keyframes btnSheen {
+  0% {
+    transform: translateX(-150%) skewX(-22deg);
+  }
+  32%,
+  100% {
+    transform: translateX(260%) skewX(-22deg);
+  }
+}
+
+.btn-sheen::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  width: 44%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.42),
+    transparent
+  );
+  animation: btnSheen 4.6s ease-in-out infinite;
+  pointer-events: none;
+}
+
+/* Soft ambient breathing orb */
+@keyframes orbFloat {
+  0%,
+  100% {
+    opacity: 0.24;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.38;
+    transform: scale(1.06);
+  }
+}
+
+.animate-orb-float {
+  animation: orbFloat 7s ease-in-out infinite;
+}
+
+/* Custom emerald range slider */
+input[type="range"].gc-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 6px;
+  border-radius: 999px;
+  background: #1e293b;
+  outline: none;
+}
+
+input[type="range"].gc-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 999px;
+  background: #34d399;
+  border: 3px solid #05080f;
+  box-shadow: 0 0 0 2px rgba(52, 211, 153, 0.45), 0 6px 16px rgba(16, 185, 129, 0.45);
+  cursor: pointer;
+  transition: transform 0.15s ease;
+}
+
+input[type="range"].gc-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.12);
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #05080f;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #10b981;
+}
