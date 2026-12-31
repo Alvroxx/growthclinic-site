@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>GrowthClinic — Apresentação Oficial por Alvaro Leal</title>
+  <meta name="description" content="Sistema profissional com Inteligência Artificial que recupera pacientes e receita para clínicas. Criado e publicado na internet por Alvaro Leal." />
+  <meta property="og:title" content="GrowthClinic — Apresentação Oficial" />
+  <meta property="og:description" content="Veja o sistema profissional com Inteligência Artificial que o Alvaro criou e colocou no ar para clínicas." />
+  <meta property="og:image" content="https://alvroxx.github.io/growthclinic-site/apresentacao-capa.jpg" />
+  <meta property="og:type" content="website" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      min-height: 100vh;
+      background: linear-gradient(160deg, #052E24 0%, #064E3B 55%, #047857 100%);
+      color: #FFFFFF;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 24px 16px;
+    }
+    .container {
+      width: 100%;
+      max-width: 920px;
+      text-align: center;
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(255,255,255,0.12);
+      border: 1px solid rgba(167,243,208,0.35);
+      color: #D1FAE5;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+    .dot {
+      width: 8px; height: 8px; border-radius: 50%; background: #34D399;
+    }
+    h1 {
+      font-size: clamp(26px, 5vw, 40px);
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      margin-bottom: 8px;
+    }
+    h1 span { color: #6EE7B7; }
+    .sub {
+      font-size: clamp(14px, 2.5vw, 17px);
+      color: #D1FAE5;
+      margin-bottom: 22px;
+      line-height: 1.45;
+    }
+    .videoWrap {
+      background: #000000;
+      border-radius: 18px;
+      overflow: hidden;
+      border: 1px solid rgba(167,243,208,0.3);
+      box-shadow: 0 24px 60px rgba(0,0,0,0.4);
+    }
+    video {
+      width: 100%;
+      display: block;
+      aspect-ratio: 16 / 9;
+      background: #03261D;
+    }
+    .actions {
+      margin-top: 20px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px 22px;
+      border-radius: 12px;
+      font-size: 14px;
+      font-weight: 700;
+      text-decoration: none;
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+    .btn:active { transform: scale(0.98); }
+    .btnPrimary {
+      background: #FFFFFF;
+      color: #064E3B;
+      box-shadow: 0 10px 24px rgba(0,0,0,0.2);
+    }
+    .btnSecondary {
+      background: rgba(255,255,255,0.12);
+      color: #FFFFFF;
+      border: 1px solid rgba(255,255,255,0.28);
+    }
+    .footer {
+      margin-top: 22px;
+      font-size: 13px;
+      color: #A7F3D0;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="badge"><span class="dot"></span> Apresentação Oficial · 100% No Ar</div>
+    <h1>Growth<span>Clinic</span></h1>
+    <p class="sub">Sistema profissional com Inteligência Artificial que recupera pacientes e receita para clínicas.</p>
+    <div class="videoWrap">
+      <video controls playsinline preload="metadata" poster="apresentacao-capa.jpg">
+        <source src="apresentacao-growthclinic.mp4" type="video/mp4" />
+        Seu navegador não suporta vídeo HTML5.
+      </video>
+    </div>
+    <div class="actions">
+      <a class="btn btnPrimary" href="https://growthclinic-supabase.vercel.app" target="_blank" rel="noopener">Abrir Sistema ao Vivo</a>
+      <a class="btn btnSecondary" href="apresentacao-growthclinic.mp4" download="Apresentacao-GrowthClinic-Alvaro-Leal.mp4">Baixar Vídeo (MP4)</a>
+    </div>
+    <p class="footer">Criado e publicado na internet por Alvaro Leal</p>
+  </div>
+</body>
+</html>
